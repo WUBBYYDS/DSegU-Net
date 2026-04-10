@@ -1,0 +1,16 @@
+# Model paths
+model_config: "models/ldm/stable-diffusion-v1/v1-inference.yaml"
+ckpt: "models/ldm/stable-diffusion-v1/sd-v1-4.ckpt"
+
+# Style transfer parameters
+ddim_steps: 50
+ddim_eta: 0.0
+gamma: 0.75
+tau: 1.5
+start_step: 49
+target_layers: [6,7,8,9,10,11]
+
+# Image parameters
+image_size: 256
+latent_channels: 4
+downsample_factor: 8
